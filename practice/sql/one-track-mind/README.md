@@ -2,7 +2,7 @@
 
 *Some users only ever read, never write. Find where the read-only crowd gathers.*
 
-[SQL · Medium · on DataDriven](https://datadriven.io/problems/one_track_mind)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/one_track_mind)
 
 ## How it went
 
